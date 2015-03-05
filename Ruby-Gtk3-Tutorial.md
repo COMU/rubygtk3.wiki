@@ -3,7 +3,7 @@
 
 Gtk also is used by Gnome desktop tools.
 
-For Ruby applications you should use gems to install needed librarys, or sometimes system packages (deb, rpm, ..) can be enough to use a ruby libraries.
+For Ruby applications you should use gem to install needed library, or sometimes system packages (deb, rpm, ..) can be enough to use a ruby libraries.
 
 ### Installation
 `sudo gem install gtk3`
