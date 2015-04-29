@@ -17,4 +17,5 @@ You can run Ruby on Netbeans and Rubymine. They supply auto-completion, spell ch
 
 ### Interactive Shell:
 
-I strongly recommend to use pry, it is quite good shell. It has auto-completion, highlighted text.
+I strongly recommend to use pry, it is quite good shell. It has auto-completion, highlighted text.<br>
+For mor information see: http://pryrepl.org/
