@@ -14,3 +14,7 @@ Under _/var/lib/gems/_ you can see whole installed gems on your system.
 
 ### Ruby IDEs:
 You can run Ruby on Netbeans and Rubymine. They supply auto-completion, spell checking, coding style, highlighted text etc. If you import gems on the ides, you should specify full gem path in settings.
+
+### Interactive Shell:
+
+I strongly recommend to use pry, it is quite good shell. It has auto-completion, highlighted text.
